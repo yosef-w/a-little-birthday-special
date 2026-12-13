@@ -28,5 +28,44 @@ window.PHOTOS=[
   "w": 1152,
   "h": 1536,
   "alt": "Kisanet and Yosef in front of a giant Christmas tree"
+ },
+ {
+  "src": "photos/06.jpg?v=ac722e6b",
+  "w": 900,
+  "h": 1200,
+  "alt": "The spa treatment room, softly lit",
+  "small": true
+ },
+ {
+  "src": "photos/07.jpg?v=677edb28",
+  "w": 900,
+  "h": 1200,
+  "alt": "Kisanet smiling in a white robe at the spa"
+ },
+ {
+  "src": "photos/08.jpg?v=b1c43fb3",
+  "w": 900,
+  "h": 1200,
+  "alt": "A beet dish and candlelight at dinner",
+  "small": true
+ },
+ {
+  "src": "photos/09.jpg?v=8ec670f0",
+  "w": 900,
+  "h": 1200,
+  "alt": "Dinner plates shared at the table",
+  "small": true
+ },
+ {
+  "src": "photos/10.jpg?v=be34527b",
+  "w": 1200,
+  "h": 900,
+  "alt": "Kisanet and Yosef leaning together at dinner"
+ },
+ {
+  "src": "photos/11.jpg?v=6bcff264",
+  "w": 900,
+  "h": 1200,
+  "alt": "Kisanet smiling behind a birthday dessert with a lit candle"
  }
 ];
