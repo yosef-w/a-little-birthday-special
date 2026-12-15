@@ -24,10 +24,10 @@ window.PHOTOS=[
   "alt": "Kisanet and Yosef together in front of a red velvet curtain"
  },
  {
-  "src": "photos/05.jpg?v=a0596dcb",
-  "w": 1152,
-  "h": 1536,
-  "alt": "Kisanet and Yosef with warm drinks at night"
+  "src": "photos/08.jpg?v=677edb28",
+  "w": 900,
+  "h": 1200,
+  "alt": "Kisanet smiling in a white robe at the spa"
  },
  {
   "src": "photos/06.jpg?v=9bc18ea2",
@@ -43,10 +43,10 @@ window.PHOTOS=[
   "small": true
  },
  {
-  "src": "photos/08.jpg?v=677edb28",
-  "w": 900,
-  "h": 1200,
-  "alt": "Kisanet smiling in a white robe at the spa"
+  "src": "photos/05.jpg?v=a0596dcb",
+  "w": 1152,
+  "h": 1536,
+  "alt": "Kisanet and Yosef with warm drinks at night"
  },
  {
   "src": "photos/09.jpg?v=b1c43fb3",
